@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>IMAGE GALLERY</h1>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search images..." onkeyup="searchImages()">
+</div>
+
+<div class="main-container">
+    <div class="filter-buttons sidebar">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('city')">City</button>
+        <button onclick="filterImages('Animals')">Animals</button>
+    </div>
+
+    <div class="gallery">
+        <img src="https://cdn.stocksnap.io/img-thumbs/280h/enchanting-forest_1CFKSWRR5X.jpg" class="nature" data-name="mountain" onclick="openLightbox(4)">
+        <img src="https://www.shutterstock.com/image-photo/awesome-alpine-highlands-sunny-day-600nw-1059857165.jpg" class="nature" data-name="mountain" onclick="openLightbox(4)">
+        <img src="https://thumbs.dreamstime.com/b/landscape-nature-mountan-alps-rainbow-76824355.jpg" class="nature" data-name="mountain" onclick="openLightbox(4)">
+        <img src="https://images.pexels.com/photos/814898/pexels-photo-814898.jpeg"
+        class="Animals" data-name="lion" onclick="openLightbox(7)">
+        <img src="https://media.istockphoto.com/id/545428136/photo/grants-gazelle.jpg?s=1024x1024&w=is&k=20&c=1CWM8lUJsftTfTE4eqEStL9GOFwq8dQ7UAbpddlLTJg="
+        class="Animals" data-name="lion" onclick="openLightbox(7)">
+        <img src="https://cdn.pixabay.com/photo/2015/04/10/01/41/fox-715588_1280.jpg"
+        class="Animals" data-name="lion" onclick="openLightbox(7)">
+        <img src="https://cdn.pixabay.com/photo/2016/11/14/03/56/tiger-1822537_1280.jpg"
+        class="Animals" data-name="lion" onclick="openLightbox(7)">
+        <img src="https://www.shutterstock.com/image-photo/sun-sets-behind-mountain-ranges-600nw-2479236003.jpg" class="nature" data-name="mountain" onclick="openLightbox(4)">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmDpdESZq-3Wpj65-s4kbDNMSKFbW5eJUY2Q&s" class="nature" data-name="mountain" onclick="openLightbox(4)">
+        <img src="https://img.freepik.com/free-photo/new-york-city_649448-1679.jpg?semt=ais_hybrid&w=740&q=80" class="city" data-name="urban road" onclick="openLightbox(3)">
+        <img src="https://images.pexels.com/photos/169647/pexels-photo-169647.jpeg?cs=srgb&dl=pexels-peng-liu-45946-169647.jpg&fm=jpg" class="city" data-name="urban road" onclick="openLightbox(3)">
+        <img src="https://media.gettyimages.com/id/1475073978/photo/street-in-manhattan-downtown-with-crysler-building-new-york-city-usa.jpg?s=612x612&w=gi&k=20&c=_uQkpVjbShQzUiXCAfat7dgK-05zhjZ6pJhGI7jlYqw=" class="city" data-name="urban road" onclick="openLightbox(3)">
+         <img src="https://www.shutterstock.com/image-photo/empty-streets-sidewalks-5th-avenue-600nw-2459090389.jpg" class="city" data-name="urban road" onclick="openLightbox(3)">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7QYlHlvHh2sXneJ6HiKFWAXslxG_8eWOBXw&s" class="city" data-name="urban road" onclick="openLightbox(3)">
+          <img src="https://a-z-animals.com/media/2021/05/Favorite-and-Most-Popular-Animals-header.jpg"
+        class="Animals" data-name="lion" onclick="openLightbox(7)">
+    </div>
+
+</div>
+
+<div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <span class="nav-btn prev" onclick="prevImage()">❮</span>
+    <img id="lightbox-img">
+    <span class="nav-btn next" onclick="nextImage()">❯</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
